@@ -1,5 +1,7 @@
 {{$NEXT}}
 
+    - Generate run, job, and other harness ids as version 7 UUIDs, using Test2::Util::UUID and the UUID module 0.35 or newer.
+
 1.000182  2026-10-26 17:51:08-07:00 America/Los_Angeles
 
 1.000181  2026-10-26 12:51:38-07:00 America/Los_Angeles

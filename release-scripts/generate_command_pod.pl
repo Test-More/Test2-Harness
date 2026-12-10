@@ -5,6 +5,15 @@ chdir($ARGV[0]) or die "Could not chdir to $ARGV[0]";
 
 unshift @INC => './lib';
 
+# Document only this distribution's options. App::Yath finds plugins anywhere in @INC, so a yath plugin installed on
+# the release machine, such as Test2-Harness-UI's, would otherwise have its options written into these docs.
+require App::Yath;
+{
+    no warnings 'redefine';
+    my $find = \&App::Yath::find_libraries;
+    *App::Yath::find_libraries = sub { $find->($_[0], './lib') };
+}
+
 my $base = './lib/App/Yath/Command';
 
 opendir(my $dh, $base) or die "Could not open command dir!";

@@ -4,7 +4,7 @@ use warnings;
 
 use Carp qw/croak/;
 
-our $VERSION = '1.000184';
+our $VERSION = '1.000185';
 
 BEGIN {
     local $@ = undef;

@@ -2,7 +2,7 @@ package App::Yath::Command::projects;
 use strict;
 use warnings;
 
-our $VERSION = '1.000184';
+our $VERSION = '1.000185';
 
 use parent 'App::Yath::Command::test';
 use Test2::Harness::Util::HashBase;

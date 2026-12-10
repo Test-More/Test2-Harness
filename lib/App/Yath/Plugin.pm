@@ -2,7 +2,7 @@ package App::Yath::Plugin;
 use strict;
 use warnings;
 
-our $VERSION = '1.000184';
+our $VERSION = '1.000185';
 
 use parent 'Test2::Harness::Plugin';
 

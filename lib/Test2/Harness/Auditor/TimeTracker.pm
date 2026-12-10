@@ -2,7 +2,7 @@ package Test2::Harness::Auditor::TimeTracker;
 use strict;
 use warnings;
 
-our $VERSION = '1.000184';
+our $VERSION = '1.000185';
 
 use Test2::Harness::Util qw/hub_truth/;
 use Test2::Util::Times qw/render_duration/;

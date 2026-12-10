@@ -2,7 +2,7 @@ package App::Yath::Plugin::Cover;
 use strict;
 use warnings;
 
-our $VERSION = '1.000184';
+our $VERSION = '1.000185';
 
 use File::Spec();
 use Test2::Harness::Util qw/clean_path mod2file/;

@@ -2,7 +2,7 @@ package App::Yath::Command::collector;
 use strict;
 use warnings;
 
-our $VERSION = '1.000183';
+our $VERSION = '1.000184';
 
 use File::Spec;
 

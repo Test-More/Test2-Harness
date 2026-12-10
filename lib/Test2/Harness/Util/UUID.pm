@@ -2,7 +2,7 @@ package Test2::Harness::Util::UUID;
 use strict;
 use warnings;
 
-our $VERSION = '1.000183';
+our $VERSION = '1.000184';
 
 use Test2::Util::UUID qw/gen_uuid/;
 use Importer 'Importer' => 'import';

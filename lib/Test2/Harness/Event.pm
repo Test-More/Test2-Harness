@@ -2,7 +2,7 @@ package Test2::Harness::Event;
 use strict;
 use warnings;
 
-our $VERSION = '1.000183';
+our $VERSION = '1.000184';
 
 use Carp qw/confess/;
 use Time::HiRes qw/time/;
